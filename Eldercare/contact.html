@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Enat Elderly Care Service</title>
+
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <h2 class="logo">EECS</h2>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="caregivers.html">Caregivers</a>
+            <a href="services.html">Services</a>
+            <a href="contact.html" class="active">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Contact Section -->
+    <section class="contact-wrapper">
+
+        <!-- LEFT SIDE -->
+        <div class="contact-info">
+            <h2>Get in touch</h2>
+            <p>
+                We’re here to answer your questions and help you explore the best care 
+                options for your loved ones. Whether you need information or want to 
+                schedule a consultation, we’re happy to assist.
+            </p><br>
+
+            <p><strong>Phone:</strong> +251 912 345 678</p>
+            <p><strong>Email:</strong> enatcare@example.com</p>
+            <p><strong>Location:</strong> Addis Ababa, Ethiopia</p>
+
+            <h3>Social Links</h3>
+            <div class="social-icons">
+                <a href="https://www.facebook.com/YourPage" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+                <a href="https://www.instagram.com/YourProfile" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://twitter.com/YourProfile" target="_blank"><i class="fa-brands fa-twitter"></i></a>
+                <a href="https://www.linkedin.com/in/YourProfile" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+        </div>
+
+        <!-- RIGHT SIDE -->
+        <div class="contact-form">
+            <h2>Send us a message</h2>
+
+            <form action="https://formspree.io/f/xanrbraj" method="POST" target="_top">
+                
+                <!-- Redirect to thankyou.html after submission -->
+                <input type="hidden" name="_next" value="thankyou.html">
+
+                <label for="name">Your Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Your Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="phone">Phone Number (Optional):</label>
+                <input type="tel" id="phone" name="phone">
+
+                <label for="subject">Reason for Contact:</label>
+                <select id="subject" name="subject" required>
+                    <option value="">-- Select Reason --</option>
+                    <option value="inquiry">General Inquiry</option>
+                    <option value="request">Request Service / Care Plan</option>
+                    <option value="meeting">Schedule a Meeting</option>
+                    <option value="feedback">Feedback</option>
+                </select>
+
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+
+                <button type="submit">Submit Message</button>
+            </form>
+        </div>
+
+    </section>
+
+    <footer>
+        © 2024 Enat Elderly Care Service. All Rights Reserved.
+    </footer>
+
+</body>
+</html>
